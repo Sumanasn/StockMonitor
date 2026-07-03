@@ -1,0 +1,42 @@
+# Secrets
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Data files — too large for git
+data/
+*.parquet
+*.csv
+# ...except small, version-controlled seed data — not a data dump
+!watchlist/*.csv
+*.json.gz
+*.log
+
+# Airflow runtime
+airflow/logs/
+airflow/plugins/__pycache__/
+
+# MinIO local storage
+minio_data/
+
+# Great Expectations uncommitted
+data_quality/uncommitted/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Claude Code local tooling config — machine-specific, not project code
+.claude/
